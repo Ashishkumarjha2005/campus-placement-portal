@@ -1,0 +1,12 @@
+{
+  "name": "campus-placement-portal",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm --prefix backend run dev\" \"npm --prefix frontend start\"",
+    "start": "npm --prefix backend start & npm --prefix frontend start"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
